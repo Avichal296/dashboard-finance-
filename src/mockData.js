@@ -1,0 +1,342 @@
+// mockData.js
+// 20+ realistic financial transactions for the Finance Dashboard
+
+export const mockTransactions = [
+  {
+    id: "txn_001",
+    title: "Salary Credit",
+    description: "Monthly salary from Infosys Ltd.",
+    amount: 95000,
+    type: "income",
+    category: "Salary",
+    date: "2025-06-01",
+    status: "completed",
+    account: "HDFC Savings ****4821",
+    icon: "💰",
+  },
+  {
+    id: "txn_002",
+    title: "AWS Cloud Services",
+    description: "Monthly cloud infrastructure billing",
+    amount: -12400,
+    type: "expense",
+    category: "Technology",
+    date: "2025-06-02",
+    status: "completed",
+    account: "ICICI Business ****7743",
+    icon: "☁️",
+  },
+  {
+    id: "txn_003",
+    title: "Swiggy Order",
+    description: "Dinner order – Burger King",
+    amount: -650,
+    type: "expense",
+    category: "Food & Dining",
+    date: "2025-06-03",
+    status: "completed",
+    account: "HDFC Savings ****4821",
+    icon: "🍔",
+  },
+  {
+    id: "txn_004",
+    title: "Freelance Payment",
+    description: "UI/UX design project – Client: Nexora Inc.",
+    amount: 35000,
+    type: "income",
+    category: "Freelance",
+    date: "2025-06-04",
+    status: "completed",
+    account: "HDFC Savings ****4821",
+    icon: "🎨",
+  },
+  {
+    id: "txn_005",
+    title: "Netflix Subscription",
+    description: "Monthly premium plan renewal",
+    amount: -649,
+    type: "expense",
+    category: "Entertainment",
+    date: "2025-06-05",
+    status: "completed",
+    account: "Axis Credit ****2210",
+    icon: "🎬",
+  },
+  {
+    id: "txn_006",
+    title: "Stock Dividend – TCS",
+    description: "Quarterly dividend payout",
+    amount: 4200,
+    type: "income",
+    category: "Investment",
+    date: "2025-06-06",
+    status: "completed",
+    account: "Zerodha Demat",
+    icon: "📈",
+  },
+  {
+    id: "txn_007",
+    title: "Electricity Bill",
+    description: "MPPKVVCL June bill payment",
+    amount: -1830,
+    type: "expense",
+    category: "Utilities",
+    date: "2025-06-07",
+    status: "completed",
+    account: "HDFC Savings ****4821",
+    icon: "⚡",
+  },
+  {
+    id: "txn_008",
+    title: "Amazon Shopping",
+    description: "Mechanical keyboard + mouse combo",
+    amount: -7499,
+    type: "expense",
+    category: "Shopping",
+    date: "2025-06-08",
+    status: "completed",
+    account: "Axis Credit ****2210",
+    icon: "🛍️",
+  },
+  {
+    id: "txn_009",
+    title: "Mutual Fund SIP",
+    description: "Parag Parikh Flexi Cap – Monthly SIP",
+    amount: -10000,
+    type: "expense",
+    category: "Investment",
+    date: "2025-06-09",
+    status: "completed",
+    account: "HDFC Savings ****4821",
+    icon: "📊",
+  },
+  {
+    id: "txn_010",
+    title: "Zomato Pro Refund",
+    description: "Order cancellation refund",
+    amount: 320,
+    type: "income",
+    category: "Refund",
+    date: "2025-06-10",
+    status: "completed",
+    account: "HDFC Savings ****4821",
+    icon: "🔄",
+  },
+  {
+    id: "txn_011",
+    title: "Uber Ride",
+    description: "Airport drop – Bhopal to Raja Bhoj",
+    amount: -890,
+    type: "expense",
+    category: "Transport",
+    date: "2025-06-11",
+    status: "completed",
+    account: "HDFC Savings ****4821",
+    icon: "🚗",
+  },
+  {
+    id: "txn_012",
+    title: "YouTube Premium",
+    description: "Annual plan auto-renewal",
+    amount: -1290,
+    type: "expense",
+    category: "Entertainment",
+    date: "2025-06-12",
+    status: "completed",
+    account: "Axis Credit ****2210",
+    icon: "▶️",
+  },
+  {
+    id: "txn_013",
+    title: "Rental Income",
+    description: "Monthly rent from property – Indore",
+    amount: 18000,
+    type: "income",
+    category: "Rental",
+    date: "2025-06-13",
+    status: "completed",
+    account: "SBI Savings ****9902",
+    icon: "🏠",
+  },
+  {
+    id: "txn_014",
+    title: "Gym Membership",
+    description: "CultFit – Quarterly membership",
+    amount: -3600,
+    type: "expense",
+    category: "Health & Fitness",
+    date: "2025-06-14",
+    status: "completed",
+    account: "HDFC Savings ****4821",
+    icon: "💪",
+  },
+  {
+    id: "txn_015",
+    title: "Google One Storage",
+    description: "2TB plan monthly charge",
+    amount: -220,
+    type: "expense",
+    category: "Technology",
+    date: "2025-06-15",
+    status: "completed",
+    account: "Axis Credit ****2210",
+    icon: "🗄️",
+  },
+  {
+    id: "txn_016",
+    title: "Crypto Gains – ETH",
+    description: "Partial sale of Ethereum holdings",
+    amount: 22500,
+    type: "income",
+    category: "Investment",
+    date: "2025-06-16",
+    status: "completed",
+    account: "CoinDCX Wallet",
+    icon: "₿",
+  },
+  {
+    id: "txn_017",
+    title: "Insurance Premium",
+    description: "LIC term plan – annual premium",
+    amount: -15000,
+    type: "expense",
+    category: "Insurance",
+    date: "2025-06-17",
+    status: "pending",
+    account: "HDFC Savings ****4821",
+    icon: "🛡️",
+  },
+  {
+    id: "txn_018",
+    title: "Udemy Course",
+    description: "Complete React + Node.js Bootcamp 2025",
+    amount: -499,
+    type: "expense",
+    category: "Education",
+    date: "2025-06-18",
+    status: "completed",
+    account: "Axis Credit ****2210",
+    icon: "📚",
+  },
+  {
+    id: "txn_019",
+    title: "Referral Bonus",
+    description: "HDFC credit card referral reward",
+    amount: 1000,
+    type: "income",
+    category: "Bonus",
+    date: "2025-06-19",
+    status: "completed",
+    account: "HDFC Savings ****4821",
+    icon: "🎁",
+  },
+  {
+    id: "txn_020",
+    title: "Grocery – DMart",
+    description: "Weekly grocery run",
+    amount: -2340,
+    type: "expense",
+    category: "Food & Dining",
+    date: "2025-06-20",
+    status: "completed",
+    account: "HDFC Savings ****4821",
+    icon: "🛒",
+  },
+  {
+    id: "txn_021",
+    title: "Client Retainer – Feb",
+    description: "Monthly retainer – StartupX consulting",
+    amount: 50000,
+    type: "income",
+    category: "Freelance",
+    date: "2025-06-21",
+    status: "pending",
+    account: "HDFC Savings ****4821",
+    icon: "💼",
+  },
+  {
+    id: "txn_022",
+    title: "Spotify Premium",
+    description: "Individual plan – monthly",
+    amount: -119,
+    type: "expense",
+    category: "Entertainment",
+    date: "2025-06-22",
+    status: "completed",
+    account: "Axis Credit ****2210",
+    icon: "🎵",
+  },
+  {
+    id: "txn_023",
+    title: "Medical – Apollo Pharmacy",
+    description: "Prescription medicines + vitamins",
+    amount: -1650,
+    type: "expense",
+    category: "Health & Fitness",
+    date: "2025-06-23",
+    status: "completed",
+    account: "HDFC Savings ****4821",
+    icon: "💊",
+  },
+];
+
+// ─── Summary Stats (derived, for quick access) ────────────────────────────────
+export const computeSummary = (transactions) => {
+  const totalIncome = transactions
+    .filter((t) => t.type === "income")
+    .reduce((sum, t) => sum + t.amount, 0);
+
+  const totalExpense = transactions
+    .filter((t) => t.type === "expense")
+    .reduce((sum, t) => sum + Math.abs(t.amount), 0);
+
+  const balance = totalIncome - totalExpense;
+
+  return { totalIncome, totalExpense, balance };
+};
+
+// ─── Category Breakdown (for Pie/Bar charts) ──────────────────────────────────
+export const getCategoryBreakdown = (transactions) => {
+  const map = {};
+  transactions
+    .filter((t) => t.type === "expense")
+    .forEach((t) => {
+      map[t.category] = (map[t.category] || 0) + Math.abs(t.amount);
+    });
+  return Object.entries(map).map(([name, value]) => ({ name, value }));
+};
+
+// ─── Monthly Trend (for Line/Area charts) ─────────────────────────────────────
+export const getMonthlyTrend = (_transactions) => {
+  // Static mock for 6-month trend (extend dynamically as needed)
+  return [
+    { month: "Jan", income: 112000, expense: 48000 },
+    { month: "Feb", income: 98000, expense: 52000 },
+    { month: "Mar", income: 135000, expense: 61000 },
+    { month: "Apr", income: 107000, expense: 44000 },
+    { month: "May", income: 120000, expense: 57000 },
+    { month: "Jun", income: 225820, expense: 58236 },
+  ];
+};
+
+// ─── All unique categories (for Filter dropdown) ──────────────────────────────
+export const ALL_CATEGORIES = [
+  "All",
+  "Salary",
+  "Freelance",
+  "Investment",
+  "Rental",
+  "Refund",
+  "Bonus",
+  "Food & Dining",
+  "Entertainment",
+  "Technology",
+  "Utilities",
+  "Shopping",
+  "Transport",
+  "Health & Fitness",
+  "Insurance",
+  "Education",
+];
+
+export const ALL_TYPES = ["All", "income", "expense"];
